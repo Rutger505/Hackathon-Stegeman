@@ -1,5 +1,12 @@
 .idea
 
-# WordPress backup files
+# WordPress itself, its plugins, themes and uploads: created by docker compose and wp-admin
+/wp-admin/
+/wp-content/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
 *.wpress
-wp-content/ai1wm-backups/*.wpress
